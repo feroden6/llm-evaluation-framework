@@ -1,0 +1,4 @@
+{"id":"math-001","prompt":"What is 2 + 2?","reference":"4","prediction":"4","latency_ms":84}
+{"id":"capital-001","prompt":"Capital of France?","reference":"Paris","prediction":"Paris","latency_ms":102}
+{"id":"science-001","prompt":"What gas do plants absorb?","reference":"carbon dioxide","prediction":"Carbon dioxide.","latency_ms":118}
+{"id":"history-001","prompt":"Who wrote Hamlet?","reference":"William Shakespeare","prediction":"Shakespeare","latency_ms":141}
